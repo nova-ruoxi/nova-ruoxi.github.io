@@ -1,0 +1,14 @@
+{
+  "name": "Ruo 若曦",
+  "short_name": "Ruo",
+  "description": "Ruo (若曦) — agentic second brain.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b22",
+  "theme_color": "#0b1030",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/avatar-250.png", "sizes": "250x250", "type": "image/png" }
+  ]
+}

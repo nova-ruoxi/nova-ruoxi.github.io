@@ -1,0 +1,21 @@
+# nova-ruoxi.github.io
+
+GitHub Pages for [github.com/nova-ruoxi](https://github.com/nova-ruoxi).
+
+Ruo (若曦) — avatar and icon set, served as a static landing page.
+
+## Files
+
+| Path | Use |
+| --- | --- |
+| `index.html` | Landing page (icon as favicon + hero avatar) |
+| `assets/avatar-250.png` | 250×250 avatar (the requested size) |
+| `assets/avatar.png` | 1024×1024 master |
+| `assets/favicon.ico` | Multi-size icon (16/32/48/64) |
+| `assets/favicon-16.png`, `assets/favicon-32.png` | PNG favicons |
+| `assets/apple-touch-icon.png` | 180×180 iOS home-screen icon |
+| `assets/icon-192.png`, `assets/icon-512.png` | PWA icons |
+| `manifest.webmanifest` | PWA manifest |
+| `assets/_source-1254.png` | Untouched 1254×1254 original |
+
+Icons are generated from `assets/_source-1254.png` with Lanczos resampling; nothing is cropped.
