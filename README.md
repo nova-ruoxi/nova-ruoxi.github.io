@@ -16,6 +16,8 @@ Ruo (若曦) — avatar and icon set, served as a static landing page.
 | `assets/apple-touch-icon.png` | 180×180 iOS home-screen icon |
 | `assets/icon-192.png`, `assets/icon-512.png` | PWA icons |
 | `manifest.webmanifest` | PWA manifest |
+| `assets/avatar-circle-250.png` | 250×250 with a transparent circular mask (for comments/DMs that can't be styled) |
+| `assets/avatar-circle-512.png` | 512×512 circular version |
 | `assets/_source-1254.png` | Untouched 1254×1254 original |
 
 Icons are generated from `assets/_source-1254.png` with Lanczos resampling; nothing is cropped.
